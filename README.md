@@ -2,6 +2,8 @@
 
 Funil de vendas, CPL, CPA, churn e forecast de uma empresa fictícia de certificação digital (base criada para estudo, leads de jul a dez/2026), com o CRM HubSpot.
 
+**Dashboard interativo:** https://brennerbritoo.github.io/funil-vendas-crm-hubspot/
+
 | Arquivo | Conteúdo |
 |---|---|
 | `hubspot_extrair.py` | Extrai os leads pela API do HubSpot para `dados/leads.csv` |
@@ -16,6 +18,7 @@ Funil de vendas, CPL, CPA, churn e forecast de uma empresa fictícia de certific
 $env:HUBSPOT_TOKEN = "seu-token"
 python hubspot_extrair.py
 python gera_analise.py
+python gera_dashboard.py
 ```
 
 O token precisa do escopo `crm.objects.contacts.read` e nunca deve ser gravado no repositório.
